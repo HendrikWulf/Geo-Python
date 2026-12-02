@@ -3,13 +3,13 @@ Final exercise assignment
 
 .. note::
 
-    The final exercise is due by **23:59 on Friday, November 8th, 2024**.
+    The final exercise is due by **23:59 on Monday, November 9th, 2026**.
 
 .. admonition:: Start your assignment
 
-    **You can start working on your copy of the final exercise by** `accepting the GitHub Classroom assignment <https://classroom.github.com/a/-XzSy_Vp>`__.
+    **You can start working on your copy of the final exercise by** `accepting the Classroom 50 assignment <https://classroom50.org/Geo-Python-2026/fall-2026/assignments/final-assignment/accept>`__.
 
-You can also take a look at the template repository for `the final exercise on GitHub <https://github.com/Geo-Python-2024/Final-exercise>`__ (does not require logging in). Note that you should not try to make changes to this copy of the exercise, but rather only to the copy available via GitHub Classroom.
+You can also take a look at the template repository for `the final exercise on GitHub <https://github.com/Geo-Python-2026/final-exercise>`__ (does not require logging in). Note that you should not try to make changes to this copy of the exercise, but rather only to the copy available via GitHub Classroom.
 
 .. attention::
 

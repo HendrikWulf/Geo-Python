@@ -21,13 +21,13 @@ Lesson videos
 .. admonition:: Lesson 6.1 - Data analysis with pandas
     :class: admonition-youtube
 
-    ..  youtube:: A93Gjg_66YI
+    ..  youtube:: Qb6ijogrTBs
 
     Dave Whipp & Kamyar Hasanzadeh, University of Helsinki @ `Geo-Python channel on Youtube <https://www.youtube.com/channel/UCQ1_1hZ0A1Vic2zmWE56s2A>`_.
 
 .. admonition:: Lesson 6.2 - Data analysis with pandas (ctd.), debugging
     :class: admonition-youtube
 
-    ..  youtube:: sK3XiNGiWuU
+    ..  youtube:: 0IhW49AMp-Y
 
     Dave Whipp & Kamyar Hasanzadeh, University of Helsinki @ `Geo-Python channel on Youtube <https://www.youtube.com/channel/UCQ1_1hZ0A1Vic2zmWE56s2A>`_.

@@ -1,7 +1,7 @@
 General info
 ============
 
-This is a joint course for geography and geology students at the Department of Geosciences and Geography, University of Helsinki (course codes GEOK3001 and GEOG-329-1).
+This is a joint course for geography and geology students at the Department of Geosciences and Geography, University of Helsinki (course codes GEOK3001 and MAA-261).
 
 Course materials are freely available online for anyone interested in the course contents.
 
@@ -9,9 +9,10 @@ Course meetings in Period I
 ---------------------------
 
 - Lectures:
-   - Mondays 09:15 - 12:00 in A129, Chemicum 
+   - Mondays 09:15 - 12:00 in A129, Chemicum
+   - **NOTE: We will have class in room E204, Physicum on August 31st and September 21st**.
 - Work sessions:
-   - Group 1 on Thursdays 12:15 - 15:45 in A113+A114, Physicum
+   - Group 1 on Thursdays 8:15 - 15:45 in A113+A114, Physicum
    - Group 2 on Fridays 8:15 - 11:45 in A113+A114, Physicum
 
 Instructors
@@ -22,21 +23,18 @@ Email: *firstname.lastname@helsinki.fi*
 Lecturers
 ~~~~~~~~~
 
-- Kamyar Hasanzadeh
+This is a joint course between Geography and Geology programs. 
 
-  - Office: D431, Exactum
-
-- David Whipp
-
-  - Office: D426, Exactum
+- David Whipp (Geology)
+- Kamyar Hasanzadeh (Geography)
 
 Course assistants
 ~~~~~~~~~~~~~~~~~
 
-- Nino Chkhartishvili
-- Sanni Laaksonen
-- Vili Rauhala
-- Annarosa Whitman
+- Nicklas Ferreira
+- Pip Lacey
+- Ronja Siurua
+- Elli Översti
 
 Course websites
 ---------------

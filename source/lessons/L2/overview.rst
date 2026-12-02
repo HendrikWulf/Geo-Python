@@ -20,17 +20,17 @@ After this week you will be able to:
 Lesson videos
 -------------
 
-
-.. admonition:: Lesson 2.1 - Python basics I
+.. admonition:: Lesson 2 - Basic elements of Python
     :class: admonition-youtube
 
-    ..  youtube:: rSlbEEDRdeU
+    ..  youtube:: 1OtqyjX_1CY
 
-    Dave Whipp & Kamyar Hasanzadeh, University of Helsinki @ `Geo-Python channel on Youtube <https://www.youtube.com/channel/UCQ1_1hZ0A1Vic2zmWE56s2A>`_.
+    Kamyar Hasanzadeh & Dave Whipp, University of Helsinki @ `Geo-Python channel on Youtube <https://www.youtube.com/channel/UCQ1_1hZ0A1Vic2zmWE56s2A>`_.
 
-.. admonition:: Lesson 2.2 - Python basics II and version control
+
+.. admonition:: Lesson 2.2 - Version control with Git and GitHub
     :class: admonition-youtube
 
-    ..  youtube:: 6gOYqr6fdH0
+    ..  youtube:: NjO50dSf6aA
     
-    Dave Whipp & Kamyar Hasanzadeh, University of Helsinki @ `Geo-Python channel on Youtube <https://www.youtube.com/channel/UCQ1_1hZ0A1Vic2zmWE56s2A>`_.
+    Kamyar Hasanzadeh & Dave Whipp, University of Helsinki @ `Geo-Python channel on Youtube <https://www.youtube.com/channel/UCQ1_1hZ0A1Vic2zmWE56s2A>`_.

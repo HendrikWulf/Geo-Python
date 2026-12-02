@@ -6,12 +6,12 @@
 .. image:: img/banner/geo-python-2023.png
     :class: dark-light
 
-Welcome to Geo-Python 2024!
+Welcome to Geo-Python 2026!
 ===========================
 
 The **Geo-Python** course teaches you the basic concepts of programming and scientific data analysis using the Python programming language in a format that is easy to learn and understand (no previous programming experience required).
 Each lesson is a tutorial with specific topic(s) where the aim is to gain skills and understanding how to solve common data-related tasks using Python.
-Geo-Python is jointly organized by the `Master's Program in Geography <https://www.helsinki.fi/en/degree-programmes/geography-masters-programme>`_ and the `Bachelor's Program in Geoscience <https://www.helsinki.fi/fi/koulutusohjelmat/geotieteiden-kandiohjelma>`_ at the University of Helsinki.
+Geo-Python is jointly organized by the `Bachelor's Program in Geography <https://www.helsinki.fi/fi/koulutusohjelmat/maantieteen-kandiohjelma>`_ and the `Bachelor's Program in Geoscience <https://www.helsinki.fi/fi/koulutusohjelmat/geotieteiden-kandiohjelma>`_ at the University of Helsinki.
 
 Geo-Python covers the essential skills needed to continue to more advanced courses such as `Automating GIS processes <https://autogis.github.io>`_ and/or `Introduction to Quantitative Geology <https://introqg.github.io>`_.
 
@@ -25,7 +25,7 @@ Geo-Python covers the essential skills needed to continue to more advanced cours
     The Geo-Python course is run under two course codes in teaching period I at the University of Helsinki.
     Please sign up using only one of these course codes (not both)!
 
-    - GEOG-329-1 for geography students
+    - MAA-261 for geography students
     - GEOK3001 for geology students
 
 Course format
@@ -41,7 +41,7 @@ However, the exercises you submit must must clearly reflect your own work (in sh
 
 .. admonition:: On-site teaching
 
-    Please note that the course is organized completely on site during the 2023 autumn semester.
+    Please note that the course is organized completely on site during the 2026 autumn semester.
     Online support for University of Helsinki and Aalto University students will be available in the discussion channels in Discord.
 
 Course topics
@@ -52,7 +52,7 @@ Students will also learn to use version control (git) and online repositories (G
 Themes for each week are listed below.
 You can also read more about the weekly :doc:`learning goals <course-info/learning-goals>`.
 
-The course runs for seven weeks in the autumn semester starting on the 4th of September 2023.
+The course runs for seven weeks in the autumn semester starting on the 31st of August 2026.
 New materials are updated on this course page each Monday.
 
 +----------+----------------------+
@@ -132,7 +132,7 @@ New materials are updated on this course page each Monday.
     notebooks/L2/Python-basic-elements.ipynb
     lessons/L2/intro-to-GitHub
     lessons/L2/git-basics
-    lessons/L2/GitHub-classroom
+    lessons/L2/classroom50
     notebooks/L2/gcp-2-describing-code.ipynb
     lessons/L2/why-pairs
     lessons/L2/exercise-2

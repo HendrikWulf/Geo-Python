@@ -21,13 +21,13 @@ Lesson videos
 .. admonition:: Lesson 3.1 - Repeating tasks with loops
     :class: admonition-youtube
 
-    ..  youtube:: SSoEpgKAvl8
+    ..  youtube:: ICq8fu-c04Y
 
-    Dave Whipp & Kamyar Hasanzadeh, University of Helsinki @ `Geo-Python channel on Youtube <https://www.youtube.com/channel/UCQ1_1hZ0A1Vic2zmWE56s2A>`_.
-
+    Kamyar Hasanzadeh & Dave Whipp, University of Helsinki @ `Geo-Python channel on Youtube <https://www.youtube.com/channel/UCQ1_1hZ0A1Vic2zmWE56s2A>`_.
+    
 .. admonition:: Lesson 3.2 - Conditional statements
     :class: admonition-youtube
 
-    ..  youtube:: yyE26GU5wLk
+    ..  youtube:: qUMVXphbzEA
     
-    Dave Whipp & Kamyar Hasanzadeh, University of Helsinki @ `Geo-Python channel on Youtube <https://www.youtube.com/channel/UCQ1_1hZ0A1Vic2zmWE56s2A>`_.
+    Kamyar Hasanzadeh & Dave Whipp, University of Helsinki @ `Geo-Python channel on Youtube <https://www.youtube.com/channel/UCQ1_1hZ0A1Vic2zmWE56s2A>`_.
